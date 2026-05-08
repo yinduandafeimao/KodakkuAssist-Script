@@ -1,0 +1,15 @@
+{
+  "name": "KodakkuAssist-Script",
+  "version": "1.0.0",
+  "description": "feimao 学习版脚本仓库",
+  "scripts": [
+    {
+      "name": "LV.100 军工要地克吕提俄斯魔导工厂",
+      "fileName": "LV.100 军工要地克吕提俄斯魔导工厂 [feimao.学习版].js",
+      "version": "1.0.0",
+      "downloadUrl": "https://raw.githubusercontent.com/yinduandafeimao/KodakkuAssist-Script/refs/heads/main/scripts/LV.100%20%E5%86%9B%E5%B7%A5%E8%A6%81%E5%9C%B0%E5%85%8B%E5%91%84%E6%8F%90%E4%BF%84%E6%96%AF%E9%AD%94%E5%B0%8E%E5%B7%A5%E5%8E%82%20[feimao.%E5%AD%A6%E4%B9%A0%E7%89%88].js",
+      "updateTime": "2026-05-08",
+      "changelog": "初始版本，LV.100 军工要地克吕提俄斯魔导工厂脚本 [feimao.学习版]"
+    }
+  ]
+}
